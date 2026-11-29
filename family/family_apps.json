@@ -19,13 +19,34 @@
         {
           "title": "주요 기능",
           "items": [
-            "읽기·듣기 전환 : 글은 음성(TTS)으로, 팟캐스트는 텍스트로 변환",
+            "읽기·듣기 전환 : 글은 음성(TTS)으로 낭독, 팟캐스트는 오디오로 재생",
             "재생목록 : 카드를 밀어 담고 이어서 듣기",
-            "구독 관리 : 뉴스·블로그·팟캐스트 채널 등록",
-            "변환한 음성과 텍스트는 기기 안에 보관"
+            "구독 관리 : 뉴스·블로그·팟캐스트 채널 등록"
           ]
         }
-      ]
+      ],
+      "i18n": {
+        "en": {
+          "intro": "Hearline is an app for reading and listening to media such as news, blogs and podcasts.",
+          "sections": [
+            {
+              "title": "Purpose",
+              "items": [
+                "Gather articles and broadcasts from multiple media in one place",
+                "Switch between reading and listening whenever you like"
+              ]
+            },
+            {
+              "title": "Main features",
+              "items": [
+                "Read/Listen switch : Articles are read aloud with text-to-speech (TTS), and podcasts play as audio",
+                "Playlist : Swipe cards to add them and keep listening",
+                "Subscription management : Register news, blog and podcast channels"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "magnote",
@@ -51,7 +72,98 @@
             "개인화가 가능한 홈화면 위젯"
           ]
         }
-      ]
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.rainycorn.magnote&pcampaignid=web_share",
+      "i18n": {
+        "en": {
+          "intro": "Mag Note is a simple tool for recording and managing notes, to-dos and schedules.",
+          "sections": [
+            {
+              "title": "Purpose",
+              "items": [
+                "Quickly add and manage short notes and to-dos",
+                "Check and edit what you wrote right from the widget"
+              ]
+            },
+            {
+              "title": "Main features",
+              "items": [
+                "Memo : Save phrases you want to remember",
+                "To-do : Manage tasks to do and tasks done with a to-do list",
+                "Anniversary : Calculate and show days passed or remaining",
+                "Records stored on your device and backed up to a file",
+                "Home screen widget you can personalize"
+              ]
+            }
+          ]
+        },
+        "ja": {
+          "intro": "Mag Noteは、メモ、ToDo、予定を簡単に記録・管理するツールです。",
+          "sections": [
+            {
+              "title": "目的",
+              "items": [
+                "短いメモやToDoをすばやく追加して管理",
+                "ウィジェットから記録内容を確認・編集"
+              ]
+            },
+            {
+              "title": "主な機能",
+              "items": [
+                "メモ : 覚えておきたい文言を保存",
+                "ToDo : ToDoリストでやることと済んだことを管理",
+                "記念日 : 経過日数や残り日数を計算して表示",
+                "記録は端末内に保存され、ファイルにバックアップ可能",
+                "カスタマイズできるホーム画面ウィジェット"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "intro": "Mag Note ist ein einfaches Werkzeug zum Erfassen und Verwalten von Notizen, Aufgaben und Terminen.",
+          "sections": [
+            {
+              "title": "Zweck",
+              "items": [
+                "Kurze Notizen und Aufgaben schnell hinzufügen und verwalten",
+                "Gespeichertes direkt im Widget ansehen und bearbeiten"
+              ]
+            },
+            {
+              "title": "Hauptfunktionen",
+              "items": [
+                "Notiz : Merkenswerte Texte speichern",
+                "Aufgabe : Offene und erledigte Aufgaben in einer To-do-Liste verwalten",
+                "Jahrestag : Vergangene oder verbleibende Tage berechnen und anzeigen",
+                "Notizen werden auf dem Gerät gespeichert und lassen sich in eine Datei sichern",
+                "Anpassbares Widget für den Startbildschirm"
+              ]
+            }
+          ]
+        },
+        "zh": {
+          "intro": "Mag Note 是簡單記錄與管理備忘錄、待辦事項和行程的工具。",
+          "sections": [
+            {
+              "title": "目的",
+              "items": [
+                "快速新增並管理簡短備忘與待辦事項",
+                "直接在小工具中查看並編輯所記錄的內容"
+              ]
+            },
+            {
+              "title": "主要功能",
+              "items": [
+                "備忘錄 : 儲存想記住的內容",
+                "待辦事項 : 以待辦清單管理要做與已完成的事項",
+                "紀念日 : 計算並顯示已過或剩餘的天數",
+                "記錄儲存在裝置內，並可備份成檔案",
+                "可個人化的主畫面小工具"
+              ]
+            }
+          ]
+        }
+      }
     },
     {
       "id": "steeltoolbox",
@@ -79,12 +191,146 @@
             "HKMC 차량 조회 : 현대, 기아차의 차종별 Code 조회",
             "이슬점 계산 등의 편의기능"
           ]
+        },
+        {
+          "title": "대상 사용자",
+          "items": [
+            "철강 제조사의 연구소, 품질 및 생산팀 엔지니어"
+          ]
         }
-      ]
+      ],
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.seah.steeltoolbox&pcampaignid=web_share",
+      "i18n": {
+        "en": {
+          "intro": "Steel Toolbox is a steel engineering calculation tool.",
+          "sections": [
+            {
+              "title": "Purpose",
+              "items": [
+                "A tool that is easy to use on the shop floor and in design work",
+                "A tool that helps with calculations that are hard to remember or tedious"
+              ]
+            },
+            {
+              "title": "Main features",
+              "items": [
+                "Hardness conversion table : Convert hardness and tensile strength",
+                "Similar steel grade lookup : Cross-reference similar steel grades",
+                "Grain size : Convert ASTM grain size numbers",
+                "Product dimensions : Calculate dimensions and weight of wire and bar products",
+                "Cold-drawn bar tolerance : Calculate dimensional tolerances of bar products",
+                "Straightness conversion : Convert straightness values by length",
+                "HKMC vehicle lookup : Look up Hyundai and Kia model codes",
+                "Convenience features such as dew point calculation"
+              ]
+            },
+            {
+              "title": "Target users",
+              "items": [
+                "Engineers in R&D, quality and production teams at steel manufacturers"
+              ]
+            }
+          ]
+        },
+        "ja": {
+          "intro": "Steel Toolboxは、鉄鋼エンジニアリング計算ツールです。",
+          "sections": [
+            {
+              "title": "目的",
+              "items": [
+                "製造現場や設計実務で気軽に使えるツール",
+                "覚えにくい、または手間のかかる計算を助けるツール"
+              ]
+            },
+            {
+              "title": "主な機能",
+              "items": [
+                "硬さ換算表 : 硬さと引張強さの換算",
+                "類似鋼種検索 : 類似鋼種の照合検索",
+                "結晶粒度 : ASTM結晶粒度番号の換算",
+                "製品寸法 : 線材・棒鋼製品の寸法と重量の算出",
+                "冷間引抜棒鋼の寸法公差 : 棒鋼製品の寸法公差の算出",
+                "真直度換算 : 長さ別の真直度値の換算",
+                "HKMC車両検索 : 現代・起亜自動車の車種別コード検索",
+                "露点計算などの便利機能"
+              ]
+            },
+            {
+              "title": "対象ユーザー",
+              "items": [
+                "鉄鋼メーカーの研究所・品質・生産チームのエンジニア"
+              ]
+            }
+          ]
+        },
+        "de": {
+          "intro": "Steel Toolbox ist ein Rechenwerkzeug für die Stahltechnik.",
+          "sections": [
+            {
+              "title": "Zweck",
+              "items": [
+                "Ein Werkzeug, das sich in der Fertigung und in der Konstruktion bequem nutzen lässt",
+                "Ein Werkzeug für Berechnungen, die schwer zu merken oder umständlich sind"
+              ]
+            },
+            {
+              "title": "Hauptfunktionen",
+              "items": [
+                "Härtevergleichstabelle : Härte und Zugfestigkeit umrechnen",
+                "Suche ähnlicher Stahlsorten : Ähnliche Stahlsorten gegenüberstellen",
+                "Korngröße : ASTM-Korngrößennummern umrechnen",
+                "Produktabmessungen : Maße und Gewicht von Draht- und Stabprodukten berechnen",
+                "Maßtoleranz von Blankstahl : Maßtoleranzen von Stabprodukten berechnen",
+                "Geradheit umrechnen : Geradheitswerte je nach Länge umrechnen",
+                "HKMC-Fahrzeugsuche : Modellcodes von Hyundai und Kia nachschlagen",
+                "Komfortfunktionen wie die Taupunktberechnung"
+              ]
+            },
+            {
+              "title": "Zielgruppe",
+              "items": [
+                "Ingenieure in Forschung, Qualität und Produktion bei Stahlherstellern"
+              ]
+            }
+          ]
+        },
+        "zh": {
+          "intro": "Steel Toolbox 是鋼鐵工程計算工具。",
+          "sections": [
+            {
+              "title": "目的",
+              "items": [
+                "方便在製造現場與設計實務中使用的工具",
+                "協助處理難以記憶或繁瑣計算的工具"
+              ]
+            },
+            {
+              "title": "主要功能",
+              "items": [
+                "硬度換算表 : 硬度與抗拉強度換算",
+                "相似鋼種查詢 : 相似鋼種對照搜尋",
+                "晶粒度 : ASTM 晶粒度編號換算",
+                "產品尺寸 : 計算線材與棒鋼產品的尺寸及重量",
+                "冷拉棒鋼尺寸公差 : 計算棒鋼產品的尺寸公差",
+                "直線度換算 : 依長度換算直線度數值",
+                "HKMC 車輛查詢 : 查詢現代、起亞車款代碼",
+                "露點計算等便利功能"
+              ]
+            },
+            {
+              "title": "目標使用者",
+              "items": [
+                "鋼鐵製造商研究所、品質及生產團隊的工程師"
+              ]
+            }
+          ]
+        }
+      }
     }
   ],
   "resources": [
     {
+      "id": "font",
       "title": "글꼴 라이선스",
       "links": [
         {
@@ -94,6 +340,7 @@
       ]
     },
     {
+      "id": "icon",
       "title": "아이콘 리소스",
       "links": [
         {
