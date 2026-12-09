@@ -5,7 +5,7 @@
     {
       "id": "tunekeeper",
       "name": "Tune Keeper",
-      "date": "2027.01.22",
+      "date": "출시 준비 중",
       "icon": "icons/tunekeeper.png",
       "intro": "A Keeper that keeps your Tunes in tune.",
       "sections": [
@@ -217,12 +217,6 @@
             "HKMC 차량 조회 : 현대, 기아차의 차종별 Code 조회",
             "이슬점 계산 등의 편의기능"
           ]
-        },
-        {
-          "title": "대상 사용자",
-          "items": [
-            "철강 제조사의 연구소, 품질 및 생산팀 엔지니어"
-          ]
         }
       ],
       "storeUrl": "https://play.google.com/store/apps/details?id=com.seah.steeltoolbox&pcampaignid=web_share",
@@ -249,12 +243,6 @@
                 "HKMC vehicle lookup : Look up Hyundai and Kia model codes",
                 "Convenience features such as dew point calculation"
               ]
-            },
-            {
-              "title": "Target users",
-              "items": [
-                "Engineers in R&D, quality and production teams at steel manufacturers"
-              ]
             }
           ]
         },
@@ -279,12 +267,6 @@
                 "真直度換算 : 長さ別の真直度値の換算",
                 "HKMC車両検索 : 現代・起亜自動車の車種別コード検索",
                 "露点計算などの便利機能"
-              ]
-            },
-            {
-              "title": "対象ユーザー",
-              "items": [
-                "鉄鋼メーカーの研究所・品質・生産チームのエンジニア"
               ]
             }
           ]
@@ -311,12 +293,6 @@
                 "HKMC-Fahrzeugsuche : Modellcodes von Hyundai und Kia nachschlagen",
                 "Komfortfunktionen wie die Taupunktberechnung"
               ]
-            },
-            {
-              "title": "Zielgruppe",
-              "items": [
-                "Ingenieure in Forschung, Qualität und Produktion bei Stahlherstellern"
-              ]
             }
           ]
         },
@@ -341,12 +317,6 @@
                 "直線度換算 : 依長度換算直線度數值",
                 "HKMC 車輛查詢 : 查詢現代、起亞車款代碼",
                 "露點計算等便利功能"
-              ]
-            },
-            {
-              "title": "目標使用者",
-              "items": [
-                "鋼鐵製造商研究所、品質及生產團隊的工程師"
               ]
             }
           ]
